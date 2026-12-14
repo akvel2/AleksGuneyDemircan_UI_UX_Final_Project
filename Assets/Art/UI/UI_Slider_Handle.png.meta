@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7b147904b37949d489ba8e2345b16336
+guid: 14d2f59102dfb894886a45eff7154bdc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6051091954838342462
-    second: UI_Panel_Frame_0
+      213: -7006169223402962111
+    second: UI_Slider_Handle_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +52,7 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
-  spriteBorder: {x: 28, y: 28, z: 28, w: 28}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_Panel_Frame_0
+      name: UI_Slider_Handle_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 3
-        width: 122
-        height: 122
+        x: 1
+        y: 1
+        width: 62
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3b0d57a21cc9f350800000000000000
-      internalID: 6051091954838342462
+      spriteID: 143caca263615ce90800000000000000
+      internalID: -7006169223402962111
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_Panel_Frame_0: 6051091954838342462
+      UI_Slider_Handle_0: -7006169223402962111
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -10,17 +10,18 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private UnityEngine.UI.Button playButton;
     [SerializeField] private UnityEngine.UI.Button settingsButton;
     [SerializeField] private UnityEngine.UI.Button quitButton;
-    [SerializeField] private GameObject settingsPanel;
+    [SerializeField] private SettingsPanel settingsPanel;
     [SerializeField] private string gameSceneName = "Game";
     [SerializeField] private float clickDelay = 0.25f;
 
     private bool leaving;
 
-    public void Configure(UnityEngine.UI.Button play, UnityEngine.UI.Button settings, UnityEngine.UI.Button quit)
+    public void Configure(UnityEngine.UI.Button play, UnityEngine.UI.Button settings, UnityEngine.UI.Button quit, SettingsPanel panel)
     {
         playButton = play;
         settingsButton = settings;
         quitButton = quit;
+        settingsPanel = panel;
     }
 
     private void Awake()
@@ -46,7 +47,7 @@ public class MainMenu : MonoBehaviour
     {
         if (settingsPanel != null)
         {
-            settingsPanel.SetActive(true);
+            settingsPanel.Open();
         }
         else
         {

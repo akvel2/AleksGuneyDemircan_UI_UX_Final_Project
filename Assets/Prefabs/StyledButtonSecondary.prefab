@@ -151,6 +151,7 @@ GameObject:
   - component: {fileID: 831386374927137322}
   - component: {fileID: 4402427181069108165}
   - component: {fileID: 8288115678908828140}
+  - component: {fileID: 5123834965908186404}
   m_Layer: 0
   m_Name: StyledButtonSecondary
   m_TagString: Untagged
@@ -293,3 +294,19 @@ MonoBehaviour:
   hoverColor: {r: 0.13725491, g: 0.101960786, b: 0.08627451, a: 1}
   pressedOffset: {x: 8, y: -8}
   disabledAlpha: 0.4
+  hoverColorWhilePressed: 0
+--- !u!114 &5123834965908186404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7530571374644764663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28c717bfc6454164e9eb094c30bfc9c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
+  clickClip: {fileID: 8300000, guid: 2d42729185fc8de4cb8179f9a54fe1cc, type: 3}
+  volume: 0.8
+  pitchRange: {x: 0.85, y: 1.15}
